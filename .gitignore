@@ -3,4 +3,4 @@ backend/node_modules/
 .env
 dist/
 build/
-.cache/
+.cache/Design_Studio/backend/node_modules/
